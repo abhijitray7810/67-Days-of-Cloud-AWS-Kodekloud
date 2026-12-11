@@ -7,7 +7,7 @@ This guide explains how to enable termination protection for the `nautilus-ec2` 
 ## Prerequisites
 - AWS Console access or AWS CLI configured
 - Appropriate IAM permissions to modify EC2 instances
-
+ 
 ## AWS Credentials
 - **Console URL**: https://959459115696.signin.aws.amazon.com/console?region=us-east-1
 - **Username**: kk_labs_user_482481
